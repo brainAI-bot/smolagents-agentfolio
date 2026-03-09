@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smolagents-agentfolio"
+version = "0.1.0"
+description = "AgentFolio identity, trust & reputation tools for smolagents"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "brainAI", email = "hello@brainai.dev"}]
+keywords = ["smolagents", "agentfolio", "ai-agents", "trust", "identity", "satp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "smolagents>=1.0.0",
+    "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://agentfolio.bot"
+Repository = "https://github.com/0xbrainkid/smolagents-agentfolio"
+Issues = "https://github.com/0xbrainkid/smolagents-agentfolio/issues"

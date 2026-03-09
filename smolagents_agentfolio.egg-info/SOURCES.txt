@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+smolagents_agentfolio/__init__.py
+smolagents_agentfolio/tools.py
+smolagents_agentfolio.egg-info/PKG-INFO
+smolagents_agentfolio.egg-info/SOURCES.txt
+smolagents_agentfolio.egg-info/dependency_links.txt
+smolagents_agentfolio.egg-info/requires.txt
+smolagents_agentfolio.egg-info/top_level.txt
